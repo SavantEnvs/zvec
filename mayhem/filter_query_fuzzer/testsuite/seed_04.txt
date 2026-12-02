@@ -1,0 +1,1 @@
+(id > 10 or id < 0) and price >= 2

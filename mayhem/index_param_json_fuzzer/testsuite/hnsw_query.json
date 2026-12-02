@@ -1,0 +1,1 @@
+{"topk":5,"radius":0,"ef_search":16,"is_linear":false,"index_type":"kHNSW","fetch_vector":false,"prefetch_lines":0,"prefetch_offset":8}

@@ -1,0 +1,16 @@
+703bd9caab50b139428cea1aaff9974ebee5742e thirdparty/googletest/googletest-1.10.0 https://github.com/google/googletest.git
+f93c0c69e959c1c77611d0ba8d107aa971338811 thirdparty/sparsehash/sparsehash-2.0.4 https://github.com/sparsehash/sparsehash.git
+e171aa2d15ed9eb17054558e0b3a6a413bb01067 thirdparty/gflags/gflags-2.2.2 https://github.com/gflags/gflags.git
+6a436150417120a3f9732d65a2a5c2b8d19b60fc thirdparty/rocksdb/rocksdb-8.1.1 https://github.com/facebook/rocksdb.git
+9a3624205e8774953ef18f57067b3426c1c5ada6 thirdparty/yaml-cpp/yaml-cpp-0.6.3 https://github.com/jbeder/yaml-cpp.git
+ee4d09ebef61c663c1efbfa4c18e518a03b798be thirdparty/arrow/apache-arrow-21.0.0 https://github.com/apache/arrow.git
+8f9ccfe770add9e4c64e9b25c102658e3c763b73 thirdparty/glog/glog-0.5.0 https://github.com/google/glog.git
+5ff839680134437dbf4678f3d0c7b371d84f4964 thirdparty/lz4/lz4-1.9.4 https://github.com/lz4/lz4.git
+7a3f40bc341ddfb463d6e0aa1a6265064d020cb6 thirdparty/antlr/antlr4 https://github.com/antlr/antlr4.git
+83ab7f4f578bd00e1026a7cd9f7baa4f1a62cbeb thirdparty/magic_enum/magic_enum-0.9.7 https://github.com/Neargye/magic_enum.git
+de793e8a978a51a7031efefe96573043e8251bb7 thirdparty/RaBitQ-Library/RaBitQ-Library-0.7.0 https://github.com/VectorDB-NTU/RaBitQ-Library.git
+b3602bef7d1f67521a61788a74fb5801a0e62cd3 thirdparty/cppjieba/cppjieba-5.6.7 https://github.com/yanyiwu/cppjieba.git
+2be1f976935b8ff9296b029f574d7f964be9d35d thirdparty/FastPFOR/FastPFOR-0.4.0 https://github.com/fast-pack/FastPFOR.git
+9d74077dfcdf8073536c97a00bb79d7a3c3fdaba thirdparty/limonp/limonp-v1.0.2 https://github.com/yanyiwu/limonp.git
+e5e799221b45bbb90f5fdc5c69b6b8dfbf017e78 thirdparty/utf8proc/utf8proc-2.11.3 https://github.com/JuliaStrings/utf8proc.git
+cd195b51e948a902a4312f023f4a14392516a543 thirdparty/snowball/snowball-3.1.1 https://github.com/snowballstem/snowball.git

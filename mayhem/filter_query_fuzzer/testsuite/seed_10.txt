@@ -1,0 +1,1 @@
+name in ('beta', 'gamma') and not flag = true

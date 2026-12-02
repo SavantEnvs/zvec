@@ -1,0 +1,12 @@
+project: savantenvs/zvec
+target: filter_query_fuzzer
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/filter_query_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/filter_query_fuzzer/testsuite

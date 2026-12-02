@@ -1,0 +1,12 @@
+project: savantenvs/zvec
+target: index_file_fuzzer
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/index_file_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/index_file_fuzzer/testsuite

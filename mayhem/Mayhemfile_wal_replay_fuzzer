@@ -1,0 +1,12 @@
+project: savantenvs/zvec
+target: wal_replay_fuzzer
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/wal_replay_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wal_replay_fuzzer/testsuite
